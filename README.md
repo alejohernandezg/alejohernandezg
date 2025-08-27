@@ -1,10 +1,7 @@
-# 👋 ¡Hola! Soy Alejandro Hernández González
+# 👋 Soy Alejandro Hernández González
 
-## 🚀 Data Engineer | Systems Engineer | Cloud Enthusiast
+## 🚀 Software Engineer
 
-Ingeniero de Sistemas y Computación con **+4 años de experiencia** especializado en **ingeniería de datos**, gestión de bases de datos y arquitecturas en la nube. Apasionado por transformar datos en insights valiosos y optimizar procesos empresariales.
-
-📍 **Ubicación:** Cali, Colombia  
 🔗 **LinkedIn:** [alejohernandezg](https://www.linkedin.com/in/alejohernandezg/)  
 📧 **Email:** alejohernandezg@outlook.com
 
